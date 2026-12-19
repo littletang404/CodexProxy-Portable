@@ -2,7 +2,7 @@
 $dir=$PSScriptRoot
 $desktop=[Environment]::GetFolderPath('Desktop')
 $link=Join-Path $desktop 'Codex 代理版.lnk'
-$ico=Join-Path $dir 'Codex.ico'
+$ico=Join-Path $dir 'Relay.ico'
 $entry=Join-Path $dir 'Desktop.vbs'
 $target=Join-Path $env:SystemRoot 'System32\wscript.exe'
 $argsText='"'+$entry+'"'

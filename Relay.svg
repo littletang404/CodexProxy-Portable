@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>CodexProxy — Relay</title>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#233C62"/><stop offset="1" stop-color="#09132F"/></linearGradient>
+<linearGradient id="arc" x2="0" y2="1"><stop stop-color="#62FFE0"/><stop offset="1" stop-color="#009BFF"/></linearGradient>
+</defs>
+<rect x="4" y="4" width="248" height="248" rx="60" fill="url(#bg)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M159 68 C117 35 53 65 53 128 C53 191 117 221 159 188" stroke="url(#arc)" stroke-width="32"/>
+<path d="M112 128 L206 128 M173 95 L206 128 L173 161" stroke="#FFFFFF" stroke-width="25"/>
+</g></svg>
