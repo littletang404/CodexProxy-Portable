@@ -1,0 +1,10 @@
+/dist/
+*.zip
+*.lnk
+*.log
+*.bak
+.env*
+*.key
+*.pem
+Thumbs.db
+Desktop.ini
