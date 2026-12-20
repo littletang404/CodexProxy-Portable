@@ -1,8 +1,14 @@
 <img src="Relay.svg" width="88" alt="Relay">
 
-# CodexProxy Portable
+# CodexProxy Portable v1.4.0
 
 Windows 商店版 Codex 的个人代理启动器。使用已有的本机 HTTP 或混合代理，仅为启动的进程设置代理变量。非官方工具，不提供代理服务。
+
+## 桌面状态窗口
+
+双击「Codex 代理版」可以看到检测进度和结果。若 Codex 已运行，状态窗口提供「关闭提示」和「重启并重载代理」。重启会中断当前任务，请先保存工作。确认框默认选「否」。
+
+已有安装可解压新版到固定目录，再用 Create-Shortcut.cmd 更新快捷方式。手动指定过代理端口的用户请保留原 port.txt 设置。
 
 ## 在新电脑使用
 
